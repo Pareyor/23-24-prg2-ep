@@ -1,4 +1,4 @@
-package ReyOrtizPablo;
+package reyPablo;
 public class Profesor{
 private String nombre;
 private String apellido;
